@@ -2,10 +2,15 @@ import org.jetbrains.kotlin.gradle.tasks.KotlinCompile
 
 plugins {
 	kotlin("jvm") version "1.8.22"
+	application
 }
 
 group = "advent.calendar"
 version = "0.0.1-SNAPSHOT"
+
+application {
+	mainClass.set("advent.calendar.aoc.AocApplicationKt")
+}
 
 java {
 	sourceCompatibility = JavaVersion.VERSION_17

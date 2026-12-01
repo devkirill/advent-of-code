@@ -17,7 +17,7 @@ fun createDirIfNotExist(dir: File) {
 }
 
 object AOC {
-    val cookie = (System.getenv()["cookie"] ?: System.getProperty("cookie") ?: TODO("COOKIES!!!")).trim()
+    val cookie = (System.getenv()["aoc_cookie"] ?: System.getProperty("aoc_cookie") ?: TODO("COOKIES!!!")).trim()
 
     fun input(year: Int, day: Int): List<String> {
         val file = File("input/$year/$day.txt")
