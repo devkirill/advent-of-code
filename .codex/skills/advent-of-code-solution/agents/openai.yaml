@@ -1,0 +1,4 @@
+interface:
+  display_name: "Advent of Code solution"
+  short_description: "Write Kotlin solutions for two-part Advent of Code tasks"
+  default_prompt: "Solve the requested Advent of Code task in this repository, using the existing Kotlin framework and placing it in the required year/day file."
